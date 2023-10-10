@@ -1,6 +1,7 @@
 ## What is the BIOS?
 
 –Basic input output system. A part of the system that loads the operating system in conjunction with CMOS. BIOS is firmware which is imbedded into the hardware of the computer to enable it to aid in the starting processes of numerous parts of the computer on initialization of the system. The computers CPU upon being powered on, runs BIOS as the first program. BIOS then loads the Operating System, and works through its checklist to configure hardware, cmos setup utility, etc before handing off control to the operating system.
+
 https://www.learncomputerscienceonline.com/bios/
 
 ## Use analogies from your previous background to explain what happens during the booting process?
@@ -12,6 +13,7 @@ https://chat.openai.com/share/064370fc-175d-4867-974d-d8e99d8b1ec1
 ## What is the “Power On Self Test”?
 
 –A task performed by the BIOS to ensure all the essential hardware like RAM, CUP, storage devices, graphics cards etc are functioning correctly. If it is not, it will beep at you to let you know it failed.
+
 https://www.learncomputerscienceonline.com/bios/
 
 ## What is the CMOS?
