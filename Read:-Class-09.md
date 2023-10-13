@@ -23,3 +23,5 @@ This will be important because a large chunk of our training will live in these 
 ## Things I want to know more about
 
 --Getting over the fear of using these commands and deleting stuff I did not mean to.
+
+https://www.lifewire.com/command-prompt-2625840
