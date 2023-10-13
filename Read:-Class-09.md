@@ -14,7 +14,7 @@ This will be important because a large chunk of our training will live in these 
 
 ## What is Windows Power Shell?
 
---Another way to open up command prompt, but offers advanced command line interpretation. 
+--Another way to open up command prompt like function, but offers advanced command line interpretation. 
 
 ## What is Windows Terminal?
 
